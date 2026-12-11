@@ -1,189 +1,136 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
+  name: Seokyoon "Yoon" Chang
+  label: PhD Candidate, Ecology & Evolutionary Biology
+  email: csyoon@princeton.edu
   location: Princeton, NJ
   image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
-
-  social_networks:
-    - network: X
-      username: AlbertEinstein
-    - network: GitHub
-      username: example
-    - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+  summary: I study microbial assembly in rewilded mice and its implications for vector-borne disease transmission, combining field sampling, microbiome sequencing, vector-biting assays and mathematical modeling.
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+      - institution: Princeton University
+        location: Princeton, NJ
+        area: Ecology & Evolutionary Biology
+        studyType: Ph.D.
+        start_date: 2024
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Expected graduation: May 2027"
+          - "Thesis: Microbial assembly in rewilded mice and its implications for vector-borne disease transmission"
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
+      - institution: Marine Biological Laboratory
+        location: Woods Hole, MA
+        area: Molecular and Cell Biology of Symbiosis
+        studyType: Course
+        start_date: 2026
+        end_date: 2026
+
+      - institution: Princeton University
+        location: Princeton, NJ
+        area: Ecology & Evolutionary Biology
+        studyType: M.A.
+        start_date: 2022
+        end_date: 2024
+
+      - institution: University of Pennsylvania
+        location: Philadelphia, PA
+        area: Mathematical Biology
+        studyType: B.A.
+        start_date: 2016
+        end_date: 2021
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Thesis: The Role of Host Phenology and Co-infection in Virulence Evolution"
+          - Summa cum laude (GPA 3.99 / 4.00)
 
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: Department of Ecology and Evolutionary Biology, Princeton University
+        position: Graduate Researcher
+        location: Princeton, NJ
+        start_date: 2022
         highlights:
-          - Relativity
-          - Description 2.
+          - Led an independent project on the skin microbiomes of rewilded mice (laboratory mice released outdoors) and their relation to _Leishmania major_ infection and transmission, from molecular to population scales
+          - Ran field sampling of gut and skin microbiomes of rewilded mice, including the fieldwork logistics
+          - Processed and statistically analyzed bacterial and fungal microbiome sequencing data with a range of computational pipelines
+          - Designed and ran controlled assays exposing rewilded mice to _Phlebotomus papatasi_ sand flies to measure biting behavior and host-vector interactions
+          - Developed a theoretical model predicting how mammalian defense acquisition affects vector-borne disease transmission at the population level
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+      - company: Department of Biology, University of Pennsylvania
+        position: Research Assistant
+        location: Philadelphia, PA
+        start_date: 2019
+        end_date: 2021
         highlights:
-          - Description 1.
-          - Description 2.
+          - Ran an independent theoretical modeling project on how host phenology shapes parasite transmission in a co-infection system; supported lab work including PCR and gel electrophoresis
+          - Assisted with research on genotype-by-genotype interactions between _Medicago truncatula_ and rhizobia
 
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+      - company: Ministry of National Defense, Republic of Korea
+        position: Translation Specialist
+        start_date: 2017
+        end_date: 2019
         highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
+          - Translated contracts and letters between Korean and English
+          - Provided consecutive interpretation for Lockheed Martin at executive meetings, presentations and networking events
 
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
+    Honors and Awards:
+      - title: NSF Graduate Research Fellowship Program, Honorable Mention
+        awarder: National Science Foundation
+        date: 2024
 
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+      - title: Chief of Staff Republic of Korea Army Award
+        awarder: The 17th Hwarangdae Collegiate Forum on National Security, Korea Military Academy
+        date: 2018
 
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+      - title: Dean's List
+        awarder: University of Pennsylvania
+        date: 2017
 
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
+    Grants and Funding:
+      - bullet: "**Health and Health Policy Grant** ($5,000), Center for Health and Wellbeing, Princeton University, 2024"
+      - bullet: "**Safe Princeton Fieldwork Small Grants Program** ($250), Princeton University, 2024"
+      - bullet: "**Pre-dissertation Graduate Winter Funding** ($2,500), Princeton Institute for International and Regional Studies, 2023"
+      - bullet: "**First Year Graduate Student Summer Research Seed Money** ($2,500), Department of Ecology and Evolutionary Biology, Princeton University, 2023"
+      - bullet: "**University Scholar Grant** ($4,500), Center for Undergraduate Research and Fellowships, University of Pennsylvania, 2021"
 
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
+    Conferences and Talks:
+      - bullet: "Gut and skin bacterial assembly in germ-free and specific-pathogen-free mice released into outdoor enclosures. _Cold Spring Harbor Laboratory Microbiome_, poster, 2026"
+      - bullet: "Microbiome on a leash (or not?). _5th Annual Stony Ford Autumn Symposium_, oral presentation, 2026"
+      - bullet: "Bacterial colonization of the gut & skin of rewilded germ-free mice (with Damee Moon). _4th Annual Stony Ford Autumn Symposium_, oral presentation, 2025"
+      - bullet: "Sand flies preferentially bite rewilded laboratory mice over conventional laboratory mice. _Ecology and Evolution of Infectious Diseases_, poster, 2025"
+      - bullet: "Skin microbes and vector biting preference: choosy sand flies choose rewilded mice. _3rd Annual Stony Ford Autumn Symposium_, oral presentation, 2024"
+      - bullet: "Skin microbiome and their interaction with sand flies and Leishmania. _Woods Hole Immunoparasitology Conference_, oral presentation, 2024"
+      - bullet: "Cross-scale dynamics of cutaneous leishmaniasis: Skin microbes take flight? _Ecology and Evolution of Infectious Diseases_, poster, 2023"
+      - bullet: "Guest lecture, Phylogenetic Origins of Recognition, Signaling, and Effector Mechanisms. _Immune Systems: From Molecules to Populations_ (EEB 327), Princeton University, 2026"
+
+    Teaching and Mentoring:
+      - bullet: "Teaching assistant, _Biology of Coral Reefs_ (EEB 346, field course), Princeton University, Spring 2027"
+      - bullet: "Teaching assistant, _Immune Systems: From Molecules to Populations_ (EEB 327), Princeton University, Fall 2023 & Fall 2024"
+      - bullet: "Teaching assistant, _Life on Earth: Mechanisms of Change in Nature_ (EEB 211), Princeton University, Fall 2022"
+      - bullet: "Mentor to Jonathan Lee, undergraduate thesis student, Princeton University, 2025–2026"
+
+    Outreach and Service:
+      - bullet: "Graduate student representative, Committee on Climate for All, Princeton EEB, 2023–2025"
+      - bullet: "EEB graduate student representative, Molecular Biology Outreach Program, Princeton University, 2023–2024"
+      - bullet: "Mentor, EEB Mentors Program, Princeton University, 2023–2024"
+      - bullet: "EEB Undergraduate Liaison, Princeton University, 2022–2024"
 
     Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - name: Research
+        icon: fa-solid fa-flask
+        keywords:
+          - Mathematics
+          - Statistics
+          - Bioinformatics
+          - Microbiome analysis
+          - Field sampling
+      - name: Field
+        icon: fa-solid fa-person-hiking
+        keywords:
+          - Wilderness First Aid
+          - PADI Open Water Diver
 
     Languages:
-      - name: German
-        summary: "Native speaker"
-
+      - name: Korean
+        summary: Native
       - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
-
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
-
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+        summary: Fluent
+      - name: Mandarin
+        summary: Intermediate
